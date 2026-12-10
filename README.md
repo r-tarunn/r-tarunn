@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Tarun! 👋
 
-<!--
-**r-tarunn/r-tarunn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a BCA graduate interested in Python development and building practical web applications.
 
-Here are some ideas to get you started:
+### 💻 Technical Skills
+- **Languages:** Python, HTML, CSS, JavaScript (Basic)
+- **Framework:** Flask
+- **Database:** SQLite
+- **Tools:** Git, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Projects
+
+**1. Personal Expense Tracker**
+- A web application to record, manage, and track personal expenses.
+- Built using Python, Flask, SQLite, HTML, and CSS.
+- [View Project](https://github.com/r-tarunn/personal-expense-tracker)
+
+**2. Job Application Tracker**
+- A web application to manage job applications and track their statuses.
+- Built using Python, Flask, SQLite, HTML, and CSS.
+- [View Project](https://github.com/r-tarunn/job-application-tracker)
+
+### 🌱 Currently Learning
+- Python Object-Oriented Programming (OOP)
+- JavaScript
+
+### 📫 Connect with Me
+- [LinkedIn](https://www.linkedin.com/in/tarun-r-9123303b1/)
+- [GitHub](https://github.com/r-tarunn)
